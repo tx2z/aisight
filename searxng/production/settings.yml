@@ -26,7 +26,7 @@ outgoing:
   enable_http2: true
 
 engines:
-  # Removed from this instance: google (access denied), duckduckgo (CAPTCHA),
+  # Removed from this instance: google cse (replaced by paid APIs), google (access denied), duckduckgo (CAPTCHA),
   # bing (unrelated results), brave (results with /go/v1/ redirect URLs).
   - name: google
     engine: google
@@ -59,8 +59,34 @@ engines:
 
   - name: google cse
     engine: google_cse
-    shortcut: goc
+    inactive: true
+
+  # Paid APIs. Keys live in 1Password (vault Private): "Serper API", "Brave Search API".
+  - name: serper
+    engine: json_engine
+    shortcut: ser
+    categories: [general, web]
+    paging: false
+    search_url: https://google.serper.dev/search?q={query}&gl={lang}
+    headers:
+      X-API-KEY: "REPLACE_WITH_SERPER_API_KEY"
+    results_query: organic
+    url_query: link
+    title_query: title
+    content_query: snippet
     weight: 1.5
+    about:
+      website: https://serper.dev
+      use_official_api: true
+      require_api_key: true
+      results: JSON
+
+  - name: brave api
+    engine: braveapi
+    shortcut: bapi
+    api_key: "REPLACE_WITH_BRAVE_SEARCH_API_KEY"
+    results_per_page: 20
+    weight: 1.2
 
   - name: wikipedia
     engine: wikipedia
