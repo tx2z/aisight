@@ -14,7 +14,7 @@ No aparelho por padrão: o Apple Intelligence responde direto no seu aparelho, s
 Pergunte em português, inglês, espanhol, francês, alemão, italiano, japonês, coreano ou chinês, e o AISight busca e responde no idioma da sua pergunta.
 
 ● BUSCA REALMENTE PRIVADA
-Sem conta. Sem rastreamento. Sem anúncios. Nenhum dado vendido ou compartilhado. Os resultados vêm de um mecanismo de busca privado e de código aberto que não traça seu perfil.
+Sem conta. Sem rastreamento. Sem anúncios. Nenhum dado vendido. As perguntas vão para um servidor de busca sem logs que remove seu IP antes de consultar os provedores de busca (Serper, Brave Search, Wikipedia), que veem a pergunta, nunca quem a fez. Você pode usar seu próprio servidor. As páginas das fontes são abertas direto do seu aparelho, como numa visita normal.
 
 ● DEEP SEARCH
 Vá além dos resultados superficiais. O Deep Search faz várias etapas de pesquisa com IA para encontrar respostas melhores para perguntas complexas.
@@ -27,11 +27,11 @@ Conecte sua própria instância SearXNG e as buscas ilimitadas e o Deep Search s
 
 COMO FUNCIONA
 1. Você faz uma pergunta
-2. O AISight pesquisa a web de forma privada em vários mecanismos
+2. O AISight envia sua pergunta a um servidor de busca sem logs que remove seu IP e consulta os provedores de busca
 3. A IA lê e sintetiza os resultados — por padrão, no seu aparelho
 4. Você recebe uma resposta citada que pode verificar
 
-Perfeito para: pesquisar sem deixar rastro, obter respostas com fontes enquanto estuda, comparar produtos sem ser perseguido por anúncios, ou simplesmente buscar do jeito que deveria ser — com privacidade.
+Perfeito para: pesquisar sem ter um perfil traçado, obter respostas com fontes enquanto estuda, comparar produtos sem ser perseguido por anúncios, ou simplesmente buscar do jeito que deveria ser — com privacidade.
 
 PREÇOS SIMPLES E HONESTOS
 Grátis: 10 buscas por dia no meu servidor. Respostas completas de IA e citações. Use seu próprio provedor de IA sem custo.

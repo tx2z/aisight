@@ -14,7 +14,7 @@ En tu dispositivo por defecto: Apple Intelligence responde directamente en tu di
 Pregunta en español, inglés, francés, alemán, italiano, portugués, japonés, coreano o chino, y AISight busca y responde en el idioma de tu pregunta.
 
 ● BÚSQUEDA VERDADERAMENTE PRIVADA
-Sin cuenta. Sin rastreo. Sin anuncios. Sin datos vendidos ni compartidos. Los resultados vienen de un metabuscador privado de código abierto que no crea perfiles de ti.
+Sin cuenta. Sin rastreo. Sin anuncios. Sin datos vendidos. Las preguntas van a un servidor de búsqueda sin registros que elimina tu IP antes de consultar a los proveedores de búsqueda (Serper, Brave Search, Wikipedia), así que ven la pregunta, nunca quién la hizo. Puedes usar tu propio servidor. Las páginas de las fuentes se abren directamente desde tu dispositivo, como una visita normal.
 
 ● DEEP SEARCH
 Ve más allá de los resultados superficiales. Deep Search usa varias pasadas de investigación con IA para encontrar mejores respuestas a preguntas complejas.
@@ -27,11 +27,11 @@ Conecta tu propia instancia de SearXNG y las búsquedas ilimitadas y Deep Search
 
 CÓMO FUNCIONA
 1. Haces una pregunta
-2. AISight busca en la web de forma privada en múltiples motores
+2. AISight envía tu pregunta a un servidor de búsqueda sin registros que elimina tu IP y consulta a los proveedores de búsqueda
 3. La IA lee y sintetiza los resultados — por defecto, en tu dispositivo
 4. Recibes una respuesta con citas que puedes verificar
 
-Perfecto para: investigar sin dejar rastro, obtener respuestas con fuentes mientras estudias, comparar productos sin que te persigan con anuncios, o simplemente buscar como debería ser — en privado.
+Perfecto para: investigar sin que se cree un perfil tuyo, obtener respuestas con fuentes mientras estudias, comparar productos sin que te persigan con anuncios, o simplemente buscar como debería ser — en privado.
 
 PRECIOS SIMPLES Y HONESTOS
 Gratis: 10 búsquedas al día en mi servidor. Respuestas completas de IA y citas. Usa tu propio proveedor de IA sin coste.

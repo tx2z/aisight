@@ -13,12 +13,12 @@ layout: "single"
 | | AISight | ChatGPT Search |
 |---|---|---|
 | AI processing | On your device (opt-in: Apple Private Cloud Compute) | OpenAI cloud servers |
-| Queries tracked | No | Yes |
+| Queries tracked | Not linked to you | Yes |
 | Account required | None | Required |
-| Data used for training | Never | Opt-out available |
+| Data used for training | Never (on-device or Apple PCC) | Opt-out available |
 | Open source | Yes (MIT license) | No |
-| Search engine | SearXNG (open, multi-engine) | Bing |
-| Data jurisdiction | EU (Finland) | US |
+| Search engine | SearXNG (open): Serper, Brave Search, Wikipedia | Bing |
+| Data jurisdiction | Search server in EU (Finland) | US |
 | Free tier | 10 searches/day | Limited |
 | Pro price | **$4.99 one-time** | **$20/month** |
 
@@ -30,7 +30,7 @@ layout: "single"
 
 ## Search Quality
 
-ChatGPT Search uses Bing as its sole search backend. AISight uses SearXNG, which aggregates results from Google, Bing, Brave, and more, then ranks them using Reciprocal Rank Fusion for better coverage.
+ChatGPT Search uses Bing as its sole search backend. AISight uses SearXNG, which aggregates results from Serper (Google results), Brave Search and Wikipedia, then ranks them using Reciprocal Rank Fusion for better coverage. The default search server strips your IP address and keeps no logs, so those providers see the question, never who asked it.
 
 ## AI Quality
 
@@ -46,10 +46,10 @@ ChatGPT Plus costs **$20/month** ($240/year). AISight Pro is a **one-time $4.99 
 
 ## Who Should Choose AISight?
 
-- You want your searches to stay private — truly private, not "trust us" private
+- You want your searches not to be linked to you, and you want to check how it works yourself
 - You're in the Apple ecosystem and want native performance
 - You're tired of $20/month subscriptions
 - You want to verify what the app does ([open source, MIT license](https://github.com/tx2z/aisight))
-- You prefer EU-based infrastructure with GDPR protection
+- You prefer a search server in the EU (Finland) under GDPR
 
 **Download AISight on the App Store: [iPhone & iPad](https://apps.apple.com/us/app/aisight-ai-search-answers/id6761124676?ct=website&mt=8) · [Mac](https://apps.apple.com/us/app/aisight-ai-search-answers/id6761124676?platform=mac&ct=website&mt=12)**

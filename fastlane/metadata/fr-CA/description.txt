@@ -14,7 +14,7 @@ Sur l'appareil par défaut : Apple Intelligence répond directement sur votre ap
 Posez votre question en français, en anglais, en espagnol, en allemand, en italien, en portugais, en japonais, en coréen ou en chinois, et AISight effectue sa recherche et répond dans la langue de votre question.
 
 ● RECHERCHE VÉRITABLEMENT PRIVÉE
-Pas de compte. Pas de pistage. Pas de publicité. Aucune donnée vendue ou partagée. Les résultats Web proviennent d'un métamoteur à code source ouvert qui ne vous profile pas.
+Pas de compte. Pas de pistage. Pas de publicité. Aucune donnée vendue. Les questions vont à un serveur de recherche sans journaux qui retire votre adresse IP avant d'interroger les fournisseurs de recherche (Serper, Brave Search, Wikipedia) : ils voient la question, jamais qui l'a posée. Vous pouvez utiliser votre propre serveur. Les pages sources sont chargées directement depuis votre appareil, comme lors d'une visite normale.
 
 ● DEEP SEARCH
 Allez au-delà des résultats superficiels. Deep Search enchaîne plusieurs passes de recherche IA pour trouver de meilleures réponses aux questions complexes.
@@ -27,11 +27,11 @@ Connectez votre propre instance SearXNG et les recherches illimitées ainsi que 
 
 COMMENT ÇA FONCTIONNE
 1. Vous posez une question
-2. AISight recherche le Web de manière privée au moyen de plusieurs moteurs
+2. AISight envoie votre question à un serveur de recherche sans journaux qui retire votre IP et interroge les fournisseurs de recherche
 3. L'IA lit et synthétise les résultats — par défaut sur votre appareil
 4. Vous obtenez une réponse citée que vous pouvez vérifier
 
-Idéal pour : faire des recherches sans laisser de traces, obtenir des réponses sourcées en étudiant, comparer des produits sans être ciblé par la publicité, ou simplement chercher comme cela devrait se faire — en toute confidentialité.
+Idéal pour : faire des recherches sans qu'on construise votre profil, obtenir des réponses sourcées en étudiant, comparer des produits sans être ciblé par la publicité, ou simplement chercher comme cela devrait se faire — en toute confidentialité.
 
 TARIFICATION SIMPLE ET HONNÊTE
 Gratuit : 10 recherches par jour sur mon serveur. Réponses IA complètes et citations. Utilisez votre propre fournisseur d'IA sans frais.

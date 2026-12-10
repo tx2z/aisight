@@ -14,7 +14,7 @@ No dispositivo por predefinição: o Apple Intelligence responde diretamente no 
 Pergunte em português, inglês, espanhol, francês, alemão, italiano, japonês, coreano ou chinês, e o AISight pesquisa e responde na língua da sua pergunta.
 
 ● PESQUISA VERDADEIRAMENTE PRIVADA
-Sem conta. Sem rastreio. Sem anúncios. Nenhum dado vendido ou partilhado. Os resultados vêm de um motor de metapesquisa privado e de código aberto que não cria o seu perfil.
+Sem conta. Sem rastreio. Sem anúncios. Nenhum dado vendido. As perguntas vão para um servidor de pesquisa sem registos que remove o seu IP antes de consultar os fornecedores de pesquisa (Serper, Brave Search, Wikipedia), que veem a pergunta, nunca quem a fez. Pode usar o seu próprio servidor. As páginas das fontes são abertas diretamente a partir do seu dispositivo, como numa visita normal.
 
 ● DEEP SEARCH
 Vá além dos resultados superficiais. O Deep Search faz várias fases de pesquisa com IA para encontrar melhores respostas a perguntas complexas.
@@ -27,11 +27,11 @@ Ligue a sua própria instância SearXNG e as pesquisas ilimitadas e o Deep Searc
 
 COMO FUNCIONA
 1. Faça uma pergunta
-2. O AISight pesquisa na web de forma privada em vários motores
+2. O AISight envia a sua pergunta a um servidor de pesquisa sem registos que remove o seu IP e consulta os fornecedores de pesquisa
 3. A IA lê e sintetiza os resultados — por predefinição, no seu dispositivo
 4. Receba uma resposta citada que pode verificar
 
-Perfeito para: pesquisar sem deixar rasto, obter respostas com fontes enquanto estuda, comparar produtos sem ser perseguido por anúncios, ou simplesmente pesquisar como deve ser — com privacidade.
+Perfeito para: pesquisar sem ter um perfil traçado, obter respostas com fontes enquanto estuda, comparar produtos sem ser perseguido por anúncios, ou simplesmente pesquisar como deve ser — com privacidade.
 
 PREÇOS SIMPLES E HONESTOS
 Grátis: 10 pesquisas por dia no meu servidor. Respostas de IA completas e citações. Utilize o seu próprio fornecedor de IA sem custos.

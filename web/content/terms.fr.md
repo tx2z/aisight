@@ -6,7 +6,7 @@ layout: "single"
 
 # Conditions d'Utilisation
 
-*Dernière mise à jour : 11 novembre 2026*
+*Dernière mise à jour : 10 décembre 2026*
 
 En utilisant AISight, vous acceptez ces conditions. Veuillez les lire attentivement.
 
@@ -16,7 +16,7 @@ En téléchargeant, installant ou utilisant AISight (« l'Application »), vous 
 
 ## 2. Description du Service
 
-AISight est un moteur de réponses qui recherche sur le web via un serveur SearXNG configuré par l'utilisateur et génère des réponses en utilisant Apple Intelligence (framework FoundationModels), par défaut sur l'appareil ou, si vous l'activez, sur Private Cloud Compute d'Apple. L'Application est gratuite à télécharger. Un achat intégré unique et facultatif (AISight Pro) débloque des fonctionnalités supplémentaires ; il n'y a aucun abonnement. Si vous configurez un fournisseur d'IA personnalisé, vous utilisez votre propre compte et votre propre clé d'API ; les conditions du fournisseur s'appliquent, et les frais ou limites qu'il applique relèvent de votre responsabilité.
+AISight est un moteur de réponses qui recherche sur le web via un serveur SearXNG (celui par défaut ou celui que vous configurez) et génère des réponses en utilisant Apple Intelligence (framework FoundationModels), par défaut sur l'appareil ou, si vous l'activez, sur Private Cloud Compute d'Apple. L'Application est gratuite à télécharger. Un achat intégré unique et facultatif (AISight Pro) débloque des fonctionnalités supplémentaires ; il n'y a aucun abonnement. Si vous configurez un fournisseur d'IA personnalisé, vous utilisez votre propre compte et votre propre clé d'API ; les conditions du fournisseur s'appliquent, et les frais ou limites qu'il applique relèvent de votre responsabilité.
 
 ## 3. Avertissement sur le Contenu Généré par l'IA
 
@@ -27,17 +27,17 @@ AISight utilise l'intelligence artificielle pour générer des réponses basées
 - Vous êtes seul responsable de la vérification de l'exactitude de toute information avant de vous y fier.
 - Les citations et les sources sont fournies à titre de référence ; il vous appartient de consulter les sources originales pour confirmer leur exactitude.
 
-L'Application fournit des informations « en l'état ». Nous ne faisons aucune garantie concernant l'exactitude, l'exhaustivité, la fiabilité ou l'adéquation du contenu généré par l'IA à quelque fin que ce soit.
+L'Application fournit des informations « en l'état ». Je ne fais aucune garantie concernant l'exactitude, l'exhaustivité, la fiabilité ou l'adéquation du contenu généré par l'IA à quelque fin que ce soit.
 
 ## 4. Configuration du Serveur SearXNG
 
-AISight nécessite un serveur SearXNG pour fonctionner. Vous êtes responsable de :
+AISight envoie vos requêtes de recherche à un serveur SearXNG. Par défaut, il s'agit du serveur exploité par le développeur, fourni « en l'état » sans garantie de disponibilité. Vous pouvez utiliser votre propre serveur dans les Réglages. Si vous utilisez votre propre serveur, vous êtes responsable de :
 
 - Fournir et maintenir votre propre serveur SearXNG ou en utiliser un auquel vous êtes autorisé à accéder.
 - Vous assurer que votre serveur SearXNG est conforme aux lois applicables et aux conditions d'utilisation des moteurs de recherche qu'il interroge.
 - La configuration de sécurité et de confidentialité de votre instance SearXNG.
 
-Nous ne fournissons, n'exploitons ni ne garantissons aucun serveur SearXNG.
+Je ne garantis aucun serveur SearXNG, y compris celui par défaut.
 
 ## 5. Utilisation Acceptable
 
@@ -71,11 +71,11 @@ L'Application est fournie « EN L'ÉTAT » et « SELON DISPONIBILITÉ », sans g
 
 ## 9. Modifications des Conditions
 
-Nous nous réservons le droit de modifier ces conditions à tout moment. Les modifications seront reflétées dans l'Application avec une date mise à jour. Votre utilisation continue de l'Application après les modifications constitue l'acceptation des conditions révisées.
+Je me réserve le droit de modifier ces conditions à tout moment. Les modifications seront reflétées dans l'Application avec une date mise à jour. Votre utilisation continue de l'Application après les modifications constitue l'acceptation des conditions révisées.
 
 ## 10. Résiliation
 
-Vous pouvez cesser d'utiliser l'Application à tout moment en la supprimant de votre appareil. Nous nous réservons le droit de modifier ou d'interrompre l'Application à tout moment sans préavis.
+Vous pouvez cesser d'utiliser l'Application à tout moment en la supprimant de votre appareil. Je me réserve le droit de modifier ou d'interrompre l'Application à tout moment sans préavis.
 
 ## 11. Indemnisation
 
@@ -101,4 +101,4 @@ Ces conditions sont régies et interprétées conformément aux lois de l'Espagn
 
 ## 15. Contact
 
-Pour toute question concernant ces Conditions d'Utilisation, veuillez nous contacter à [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+Pour toute question concernant ces Conditions d'Utilisation, veuillez me contacter à [jesus@perezpaz.es](mailto:jesus@perezpaz.es).

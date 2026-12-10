@@ -6,7 +6,7 @@ layout: "single"
 
 # Termos de Utilização
 
-*Última atualização: 11 de novembro de 2026*
+*Última atualização: 10 de dezembro de 2026*
 
 Ao utilizar o AISight, concorda com estes termos. Por favor, leia-os atentamente.
 
@@ -16,7 +16,7 @@ Ao descarregar, instalar ou utilizar o AISight ("a Aplicação"), concorda em fi
 
 ## 2. Descrição do Serviço
 
-O AISight é um motor de respostas que pesquisa na web através de um servidor SearXNG configurado pelo utilizador e gera respostas utilizando Apple Intelligence (framework FoundationModels), por predefinição no dispositivo ou, se o ativar, no Private Cloud Compute da Apple. A Aplicação é gratuita para transferir. Uma compra opcional única na aplicação (AISight Pro) desbloqueia funcionalidades adicionais; não há subscrições. Se configurar um fornecedor de IA personalizado, utiliza a sua própria conta e chave de API; aplicam-se os termos do fornecedor e quaisquer custos ou limites que este aplique são da sua responsabilidade.
+O AISight é um motor de respostas que pesquisa na web através de um servidor SearXNG (o predefinido ou um que configure) e gera respostas utilizando Apple Intelligence (framework FoundationModels), por predefinição no dispositivo ou, se o ativar, no Private Cloud Compute da Apple. A Aplicação é gratuita para transferir. Uma compra opcional única na aplicação (AISight Pro) desbloqueia funcionalidades adicionais; não há subscrições. Se configurar um fornecedor de IA personalizado, utiliza a sua própria conta e chave de API; aplicam-se os termos do fornecedor e quaisquer custos ou limites que este aplique são da sua responsabilidade.
 
 ## 3. Aviso sobre Conteúdo Gerado por IA
 
@@ -27,17 +27,17 @@ O AISight utiliza inteligência artificial para gerar respostas com base em resu
 - É o único responsável pela verificação da exatidão de qualquer informação antes de nela confiar.
 - As citações e fontes são fornecidas como referência; deve consultar as fontes originais para confirmar a sua exatidão.
 
-A Aplicação fornece informações "tal como estão". Não oferecemos garantias quanto à exatidão, integridade, fiabilidade ou adequação do conteúdo gerado por IA para qualquer finalidade.
+A Aplicação fornece informações "tal como estão". Não ofereço garantias quanto à exatidão, integridade, fiabilidade ou adequação do conteúdo gerado por IA para qualquer finalidade.
 
 ## 4. Configuração do Servidor SearXNG
 
-O AISight requer um servidor SearXNG para funcionar. O utilizador é responsável por:
+O AISight envia as suas consultas de pesquisa para um servidor SearXNG. Por predefinição é o servidor gerido pelo programador, fornecido «tal como está», sem garantia de disponibilidade. Pode usar o seu próprio servidor nas Definições. Se utilizar o seu próprio servidor, o utilizador é responsável por:
 
 - Fornecer e manter o seu próprio servidor SearXNG ou utilizar um ao qual tenha autorização de acesso.
 - Garantir que o seu servidor SearXNG cumpre as leis aplicáveis e os termos de serviço dos motores de pesquisa que consulta.
 - A configuração de segurança e privacidade da sua instância SearXNG.
 
-Não fornecemos, operamos nem garantimos qualquer servidor SearXNG.
+Não garanto nenhum servidor SearXNG, incluindo o predefinido.
 
 ## 5. Utilização Aceitável
 
@@ -71,11 +71,11 @@ A Aplicação é fornecida numa base "TAL COMO ESTÁ" e "CONFORME DISPONÍVEL", 
 
 ## 9. Alterações aos Termos
 
-Reservamo-nos o direito de modificar estes termos a qualquer momento. As alterações serão refletidas na Aplicação com uma data atualizada. O uso continuado da Aplicação após as alterações constitui aceitação dos termos revistos.
+Reservo-me o direito de modificar estes termos a qualquer momento. As alterações serão refletidas na Aplicação com uma data atualizada. O uso continuado da Aplicação após as alterações constitui aceitação dos termos revistos.
 
 ## 10. Rescisão
 
-Pode deixar de utilizar a Aplicação a qualquer momento, eliminando-a do seu dispositivo. Reservamo-nos o direito de modificar ou descontinuar a Aplicação a qualquer momento sem aviso prévio.
+Pode deixar de utilizar a Aplicação a qualquer momento, eliminando-a do seu dispositivo. Reservo-me o direito de modificar ou descontinuar a Aplicação a qualquer momento sem aviso prévio.
 
 ## 11. Indemnização
 
@@ -101,4 +101,4 @@ Estes termos serão regidos e interpretados de acordo com as leis de Espanha, se
 
 ## 15. Contacto
 
-Para questões sobre estes Termos de Utilização, por favor contacte-nos em [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+Para questões sobre estes Termos de Utilização, por favor contacte-me em [jesus@perezpaz.es](mailto:jesus@perezpaz.es).

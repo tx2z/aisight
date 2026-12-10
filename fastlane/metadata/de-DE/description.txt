@@ -14,7 +14,7 @@ Standardmäßig auf dem Gerät: Apple Intelligence antwortet direkt auf deinem G
 Frag auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Japanisch, Koreanisch oder Chinesisch, und AISight sucht und antwortet in der Sprache deiner Frage.
 
 ● WIRKLICH PRIVATE SUCHE
-Kein Konto. Kein Tracking. Keine Werbung. Keine Daten verkauft oder weitergegeben. Suchergebnisse kommen von einer privaten, quelloffenen Metasuchmaschine, die kein Profil von dir erstellt.
+Kein Konto. Kein Tracking. Keine Werbung. Keine Daten verkauft. Fragen gehen an einen Suchserver ohne Logs, der deine IP-Adresse entfernt, bevor er die Suchanbieter (Serper, Brave Search, Wikipedia) fragt. Sie sehen die Frage, nie, wer sie gestellt hat. Du kannst stattdessen deinen eigenen Server nutzen. Quellseiten werden wie bei einem normalen Besuch direkt von deinem Gerät geladen.
 
 ● DEEP SEARCH
 Geh über oberflächliche Ergebnisse hinaus. Deep Search nutzt mehrere KI-Recherchedurchläufe, um bessere Antworten auf komplexe Fragen zu finden.
@@ -27,11 +27,11 @@ Verbinde deine eigene SearXNG-Instanz, und unbegrenzte Suchen sowie Deep Search 
 
 SO FUNKTIONIERT'S
 1. Du stellst eine Frage
-2. AISight durchsucht das Web privat über mehrere Suchmaschinen
+2. AISight sendet deine Frage an einen Suchserver ohne Logs, der deine IP entfernt, und fragt die Suchanbieter
 3. Die KI liest und verarbeitet die Ergebnisse — standardmäßig auf deinem Gerät
 4. Du erhältst eine belegte Antwort, die du überprüfen kannst
 
-Perfekt für: Recherche ohne Spuren zu hinterlassen, schnelle belegte Antworten beim Lernen, Produktvergleiche ohne danach mit Werbung verfolgt zu werden — oder einfach so suchen, wie es sein sollte: privat.
+Perfekt für: Recherche ohne Profilbildung, schnelle belegte Antworten beim Lernen, Produktvergleiche ohne danach mit Werbung verfolgt zu werden — oder einfach so suchen, wie es sein sollte: privat.
 
 EINFACH UND EHRLICH
 Gratis: 10 Suchen pro Tag auf meinem Server. Vollständige KI-Antworten und Quellenangaben. Eigener KI-Anbieter ohne Zusatzkosten.

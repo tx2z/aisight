@@ -95,7 +95,7 @@ For a privacy-focused app, PAS is the most effective copywriting structure:
 
 1. **Problem** (first 2 lines): "Tired of search engines that track every query and bury answers in ads?"
 2. **Agitate**: "Your search history is sold to advertisers. AI assistants send your questions to remote servers."
-3. **Solve**: "AISight searches the web and generates answers entirely on your device using Apple Intelligence. No cloud. No tracking."
+3. **Solve**: "AISight searches the web and generates answers on your device using Apple Intelligence. The search server strips your IP and keeps no logs. No tracking."
 
 #### Full Description Structure
 1. **Hook** (first 3 lines, ~167 chars): Core value proposition. This must work standalone.
@@ -115,8 +115,8 @@ For a privacy-focused app, PAS is the most effective copywriting structure:
 - Appears **above** the description in bold.
 
 #### Rotation Templates
-- **Launch**: `NEW: The answer engine that never leaves your device. Private AI search powered by Apple Intelligence.`
-- **Feature update**: `NEW in v1.1: Deep Search with expanded sources. Your data still never leaves your device.`
+- **Launch**: `NEW: The answer engine that runs its AI on your device. Private AI search powered by Apple Intelligence.`
+- **Feature update**: `NEW in v1.1: Deep Search with expanded sources. Your AI answers still stay on your device.`
 - **Milestone**: `10,000 questions answered privately. Join the movement.`
 - **Seasonal**: `New year, new search engine. Start 2027 without trackers watching every query.`
 
@@ -161,7 +161,7 @@ For a privacy-focused app, PAS is the most effective copywriting structure:
 
 **Recommended screenshot sequence for AISight:**
 1. "Ask anything. Get real answers." — query with streamed AI answer + citations
-2. "Your search never leaves your device." — privacy/on-device badge
+2. "Your AI answers stay on your device." — privacy/on-device badge
 3. "Real sources, not hallucinations." — cited sources with domain cards
 4. "No account. No subscription. No tracking." — clean, ad-free UI
 5. "Powered by Apple Intelligence." — Apple Intelligence branding
@@ -278,7 +278,7 @@ AISight has a non-consumable IAP (`com.aisight.pro`) that unlocks Pro features (
 ### For AISight Specifically
 
 **Privacy Nutrition Labels — Critical Nuance:**
-- Search queries are sent to a network server (SearXNG instance). Even though it's "self-hosted," **data leaves the device over the network**.
+- Search queries are sent to a network server (SearXNG instance). Even though it's "self-hosted," **data leaves the device over the network**. The default server strips the IP and keeps no logs, then forwards the query text (no user identifiers) to Serper, Brave Search API and Wikipedia. Source pages (up to 5 per answer) and favicons are fetched directly from the device, so those sites see the user's IP like a normal visit. Recheck the label against this data flow before each submission.
 - Apple requires you to declare **"Usage Data > Search History"** at minimum.
 - To claim "No Data Collected": You must argue that queries sent to a user-configured server they control don't constitute data collection *by the developer*. This is defensible but risky — prepare a justification in Notes for Review.
 - **Guideline 2.3.7**: Apple cross-references privacy labels with description and actual app behavior. Inconsistency = rejection. Do not claim "No Data Collected" if the description mentions connecting to a search server.
@@ -306,11 +306,11 @@ AISight has a non-consumable IAP (`com.aisight.pro`) that unlocks Pro features (
 
 ### Recommended Notes for Review — AISight Template
 
-> "AISight uses Apple's FoundationModels framework (Apple Intelligence) to generate answers on-device. No data is sent to third-party AI services.
+> "AISight uses Apple's FoundationModels framework (Apple Intelligence) to generate answers on-device. AI answers are generated on-device by default; optional Apple Private Cloud Compute (Pro) and a user-configured OpenAI-compatible provider are available on iOS/macOS 27+.
 >
-> Web search results are fetched from a self-hosted SearXNG instance (open-source metasearch engine) at a user-configured URL. A default URL (search.private-search-intelligence.app) is pre-configured and functional for testing.
+> Web search goes through a SearXNG instance (open-source metasearch engine) at a user-configured URL. A default URL (search.private-search-intelligence.app) is pre-configured and functional for testing. The default server is self-hosted in Finland and operated by the developer; it strips the user's IP address and identifying headers and keeps no logs. The query text is forwarded to Serper (Google results), Brave Search API and Wikipedia, which never see the user's IP, device or identity. The app also downloads up to 5 source pages per answer directly from the device and loads favicons from each source domain.
 >
-> No user account is required. The app requires a device that supports Apple Intelligence (iPhone 16+, iPad with M-series, Mac with M-series) running iOS 26.0 / macOS 26.0 or later.
+> No user account is required. The app requires a device that supports Apple Intelligence (iPhone 15 Pro or later, iPad with M-series, Mac with M-series) running iOS 26.0 / macOS 26.0 or later.
 >
 > Free tier: 10 searches per day. Pro unlock (non-consumable IAP) removes this limit and enables Deep Search."
 
@@ -364,7 +364,7 @@ AISight has a non-consumable IAP (`com.aisight.pro`) that unlocks Pro features (
 2. Ratings above **4.0** are critical — below 3.5 is an emergency.
 3. App Preview videos can boost conversion **20-30%**.
 4. Promotional text is your **most agile** conversion tool (no review needed).
-5. **"No Data Collected"** privacy label is a competitive differentiator for search apps.
+5. **Privacy label "Search History, Not Linked to you, Not Used to Track"** — a clear, honest label is a differentiator for search apps.
 
 ### Search Ads Integration
 - Apple Search Ads (ASA) uses the same keyword index. Your ASO keyword strategy directly affects paid acquisition costs.
@@ -382,7 +382,7 @@ Apple allows up to **35 Custom Product Pages** per app. Each has its own:
 - Promotional text
 
 **Use cases for AISight:**
-- **Privacy-focused CPP**: Linked from privacy subreddits, DuckDuckGo forums, privacy blogs. Lead with "No tracking, no cloud" messaging.
+- **Privacy-focused CPP**: Linked from privacy subreddits, DuckDuckGo forums, privacy blogs. Lead with "No tracking, AI on your device" messaging.
 - **AI-focused CPP**: Linked from AI/tech communities. Lead with "On-device AI search" messaging.
 - **Apple ecosystem CPP**: Lead with "Powered by Apple Intelligence" for Apple-centric audiences.
 
@@ -496,8 +496,8 @@ For 9 localizations, consider using the **App Store Connect API** or **Fastlane 
 
 ### Competitive Positioning — Lead With These Angles
 
-**1. "No cloud AI, no data leaves your device"** — Nuclear differentiator.
-Every competitor (Perplexity, ChatGPT, Arc Search, Google AI Overviews) sends queries to their servers. AISight does not. Lead every piece of copy with this.
+**1. "AI runs on your device, and searches never reveal who you are"** — Nuclear differentiator.
+Every competitor (Perplexity, ChatGPT, Arc Search, Google AI Overviews) sends queries to their servers. AISight sends only the query text, without your IP, to a no-log server, and the AI answer is written on your device. Lead every piece of copy with this.
 
 **2. "No account required"** — Zero-friction onboarding.
 Most AI tools require sign-up. This removes the biggest conversion barrier.
@@ -522,7 +522,7 @@ Positions AISight as part of the Apple ecosystem, not a wrapper around OpenAI.
 - To potentially lower this: implement SafeSearch / content filtering and document it in Notes for Review.
 
 ### Privacy Labels
-- Be careful with "No Data Collected" claim — search queries do leave the device (to SearXNG server).
+- Be careful with "No Data Collected" claim — search queries do leave the device (to the SearXNG server, then to Serper, Brave Search API and Wikipedia).
 - Safest approach: Declare "Usage Data > Search History" with "Data Not Linked to You" and "Data Not Used to Track You".
 - This is still a strong privacy story — much better than competitors.
 

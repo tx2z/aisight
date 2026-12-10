@@ -1,18 +1,18 @@
 ---
 title: "Privacy Policy"
-description: "Privacy Policy for AISight. We do not collect, store, or transmit your personal data. AI processing happens on your device by default."
+description: "Privacy Policy for AISight. No analytics, no tracking, no accounts. AI runs on your device by default; searches go to a no-log server that strips your IP."
 layout: "single"
 ---
 
 # Privacy Policy
 
-*Last updated: November 11, 2026*
+*Last updated: December 10, 2026*
 
-## Our Commitment to Privacy
+## My Commitment to Privacy
 
-AISight is built with privacy as a core principle. We do not collect, store, or transmit your personal data to any external servers we operate. There are no analytics, no tracking, no advertising, and no user accounts. Your data stays on your device. The only exceptions are the network requests and AI processing described below.
+AISight is built with privacy as a core principle. I do not store your searches or personal data on any server. Your search history stays on your device. There are no analytics, no tracking, no advertising, and no user accounts. The network requests and AI processing described below are the only ways data leaves your device.
 
-## Information We Do Not Collect
+## Information I Do Not Collect
 
 AISight does not collect:
 
@@ -23,7 +23,7 @@ AISight does not collect:
 - Advertising identifiers
 - Cookies or browser fingerprints
 
-We do not sell, rent, share, or monetize any user data — ever.
+I do not sell, rent, share, or monetize any user data — ever.
 
 ## Data Stored on Your Device
 
@@ -41,9 +41,9 @@ Custom AI provider settings: If you configure a custom AI provider, its URL, mod
 
 AISight makes up to four types of network requests:
 
-1. **Search Queries:** When you perform a search, your query is sent to the SearXNG server you have configured. AISight does not operate this server — you provide and control it. The privacy of your search queries depends on the configuration of your SearXNG instance.
+1. **Search Queries:** When you perform a search, your query is sent to a search server. By default this is search.private-search-intelligence.app, a self-hosted SearXNG instance in Finland (Hetzner) that I operate. It strips your IP address and identifying headers and keeps no logs. From there the query text is forwarded to Serper (serper.dev, which returns Google results; its terms fall under UK law), Brave Search API (Brave Software Inc., US, which keeps query logs for up to 90 days for billing) and Wikipedia. These providers see the query text and the server's IP address only — never your IP address, device or identity — and queries from all users arrive mixed together. Google, Bing, DuckDuckGo and Startpage are not queried directly. You can instead set your own SearXNG server in Settings; your query then goes to that server, which you control, and its privacy depends on its configuration.
 
-2. **Web Content Fetching:** AISight fetches publicly available web pages from URLs returned by search results to extract text content for AI summarization. These are standard HTTP requests similar to visiting a website in a browser.
+2. **Web Content Fetching:** AISight downloads up to 5 source web pages per answer directly from your device, not through the search server, to extract text for AI summarization. It also loads each source's favicon from https://<domain>/favicon.ico. Those websites see your IP address, as in a normal page visit.
 
 AISight does not add tracking parameters, custom headers, or identifying information to these requests beyond what is standard for URL loading on iOS/macOS.
 
@@ -59,13 +59,13 @@ By default, all AI processing in AISight happens entirely on your device using A
 
 AISight itself does not integrate with any third-party analytics, advertising, crash reporting, or data collection services.
 
-Your self-hosted SearXNG instance may have its own data practices depending on how it is configured. We recommend reviewing the SearXNG documentation for details.
+Through the default search server, your query text reaches Serper, Brave Search and Wikipedia. Each has its own terms and privacy policy, which I recommend reviewing. If you use your own SearXNG server, it may have its own data practices depending on its configuration.
 
-Web pages fetched during search may contain their own tracking mechanisms, but AISight only extracts plain text content and does not execute JavaScript or load tracking resources.
+Web pages fetched during search may contain their own tracking mechanisms, but AISight only extracts plain text content and does not execute JavaScript. Favicons are loaded from each source's own domain.
 
 ## Children's Privacy
 
-AISight does not knowingly collect any personal information from anyone, including children under 13. Since we do not collect personal data, there is no children's data to manage. However, the AI-generated content may not always be appropriate for all ages. Parental guidance is recommended.
+AISight does not knowingly collect any personal information from anyone, including children under 13. Since I do not collect personal data, there is no children's data to manage. However, the AI-generated content may not always be appropriate for all ages. Parental guidance is recommended.
 
 ## Your Rights
 
@@ -74,7 +74,7 @@ Because AISight does not collect or store your personal data on any external ser
 - **Right to Access:** All your data is stored locally on your device and accessible to you.
 - **Right to Deletion:** You can delete all app data from Settings at any time, or by deleting the app.
 - **Right to Data Portability:** Your data is stored in standard formats on your device.
-- **Right to Opt Out of Sale:** We never sell your data.
+- **Right to Opt Out of Sale:** I never sell your data.
 
 These rights apply to users in all jurisdictions, including under the EU General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).
 
@@ -82,20 +82,20 @@ These rights apply to users in all jurisdictions, including under the EU General
 
 Your data is protected by the security features built into your Apple device, including device encryption, app sandboxing, and biometric or passcode locks. Since AISight stores data only on your device using Apple's frameworks, your data benefits from the full security architecture of iOS and macOS.
 
-Network requests to your SearXNG instance and source websites use standard HTTPS encryption when the server supports it.
+Network requests to the search server and source websites use standard HTTPS encryption when the server supports it.
 
 ## Data Retention
 
-Search history is retained on your device until you explicitly delete it. No data is retained on any external server operated by us. When you delete the app, all locally stored data is removed. Deleting all data in Settings also removes your custom provider API key and settings.
+Search history is retained on your device until you explicitly delete it. I do not store your searches or personal data on any server. When you delete the app, all locally stored data is removed. Deleting all data in Settings also removes your custom provider API key and settings.
 
 ## This Website
 
-This website (private-search-intelligence.app) uses no cookies, no analytics, and no tracking. The contact form sends your message directly via email and we do not store your data on any server.
+This website (private-search-intelligence.app) uses no cookies, no analytics, and no tracking. The contact form sends your message directly via email and I do not store your data on any server.
 
 ## Changes to This Policy
 
-We may update this privacy policy from time to time. Changes will be reflected in the app with an updated "Last updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.
+I may update this privacy policy from time to time. Changes will be reflected in the app with an updated "Last updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.
 
 ## Contact
 
-If you have questions about this privacy policy, please contact us at [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+If you have questions about this privacy policy, please contact me at [jesus@perezpaz.es](mailto:jesus@perezpaz.es).

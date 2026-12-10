@@ -14,7 +14,7 @@ Sul dispositivo per impostazione predefinita: Apple Intelligence risponde dirett
 Chiedi in italiano, inglese, spagnolo, francese, tedesco, portoghese, giapponese, coreano o cinese, e AISight cerca e risponde nella lingua della tua domanda.
 
 ● RICERCA DAVVERO PRIVATA
-Nessun account. Nessun tracciamento. Nessuna pubblicità. Nessun dato venduto o condiviso. I risultati web provengono da un motore di metaricerca open-source che non ti profila.
+Nessun account. Nessun tracciamento. Nessuna pubblicità. Nessun dato venduto. Le domande vanno a un server di ricerca senza log che rimuove il tuo IP prima di interrogare i fornitori di ricerca (Serper, Brave Search, Wikipedia): vedono la domanda, mai chi l'ha fatta. Puoi usare il tuo server. Le pagine delle fonti vengono caricate direttamente dal tuo dispositivo, come in una normale visita.
 
 ● DEEP SEARCH
 Vai oltre i risultati superficiali. Deep Search usa più passaggi di ricerca IA per trovare risposte migliori a domande complesse.
@@ -27,11 +27,11 @@ Collega la tua istanza SearXNG e le ricerche illimitate e Deep Search si sblocca
 
 COME FUNZIONA
 1. Fai una domanda
-2. AISight cerca privatamente sul web tra più motori
+2. AISight invia la tua domanda a un server di ricerca senza log che rimuove il tuo IP e interroga i fornitori di ricerca
 3. L'IA legge e sintetizza i risultati — per impostazione predefinita sul tuo dispositivo
 4. Ricevi una risposta con citazioni che puoi verificare
 
-Perfetto per: fare ricerche senza lasciare tracce, ottenere risposte con fonti mentre studi, confrontare prodotti senza essere bombardato di pubblicità, o semplicemente cercare come si dovrebbe — in privato.
+Perfetto per: fare ricerche senza che venga creato il tuo profilo, ottenere risposte con fonti mentre studi, confrontare prodotti senza essere bombardato di pubblicità, o semplicemente cercare come si dovrebbe — in privato.
 
 PREZZI SEMPLICI E ONESTI
 Gratis: 10 ricerche al giorno sul mio server. Risposte IA complete e citazioni. Usa il tuo provider IA senza costi.

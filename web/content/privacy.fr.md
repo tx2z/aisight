@@ -1,18 +1,18 @@
 ---
 title: "Politique de Confidentialité"
-description: "Politique de Confidentialité d'AISight. Nous ne collectons, ne stockons ni ne transmettons vos données personnelles. Le traitement IA se fait par défaut sur votre appareil."
+description: "Politique de Confidentialité d'AISight. Pas d'analytique, pas de suivi, pas de comptes. L'IA fonctionne par défaut sur votre appareil ; les recherches vont vers un serveur sans logs qui supprime votre IP."
 layout: "single"
 ---
 
 # Politique de Confidentialité
 
-*Dernière mise à jour : 11 novembre 2026*
+*Dernière mise à jour : 10 décembre 2026*
 
-## Notre Engagement en Matière de Confidentialité
+## Mon Engagement en Matière de Confidentialité
 
-AISight est conçu avec la confidentialité comme principe fondamental. Nous ne collectons, ne stockons ni ne transmettons vos données personnelles à des serveurs externes que nous exploitons. Il n'y a ni analyse, ni suivi, ni publicité, ni comptes utilisateur. Vos données restent sur votre appareil. Les seules exceptions sont les requêtes réseau et le traitement IA décrits ci-dessous.
+AISight est conçu avec la confidentialité comme principe fondamental. Je ne stocke vos recherches ni vos données personnelles sur aucun serveur. Votre historique de recherche reste sur votre appareil. Il n'y a ni analyse, ni suivi, ni publicité, ni comptes utilisateur. Les requêtes réseau et le traitement IA décrits ci-dessous sont les seuls moyens par lesquels des données quittent votre appareil.
 
-## Informations Que Nous Ne Collectons Pas
+## Informations Que Je Ne Collecte Pas
 
 AISight ne collecte pas :
 
@@ -23,7 +23,7 @@ AISight ne collecte pas :
 - Les identifiants publicitaires
 - Les cookies ou empreintes de navigateur
 
-Nous ne vendons, ne louons, ne partageons ni ne monétisons jamais les données des utilisateurs — jamais.
+Je ne vends, ne loue, ne partage ni ne monétise jamais les données des utilisateurs — jamais.
 
 ## Données Stockées sur Votre Appareil
 
@@ -41,9 +41,9 @@ Réglages du fournisseur d'IA personnalisé : si vous configurez un fournisseur 
 
 AISight effectue jusqu'à quatre types de requêtes réseau :
 
-1. **Requêtes de recherche :** Lorsque vous effectuez une recherche, votre requête est envoyée au serveur SearXNG que vous avez configuré. AISight n'exploite pas ce serveur — c'est vous qui le fournissez et le contrôlez. La confidentialité de vos requêtes de recherche dépend de la configuration de votre instance SearXNG.
+1. **Requêtes de recherche :** Lorsque vous effectuez une recherche, votre requête est envoyée à un serveur de recherche. Par défaut, il s'agit de search.private-search-intelligence.app, une instance SearXNG auto-hébergée en Finlande (Hetzner) que j'exploite. Elle supprime votre adresse IP et les en-têtes identifiants et ne conserve aucun log. De là, le texte de la requête est transmis à Serper (serper.dev, qui renvoie des résultats Google ; ses conditions relèvent du droit britannique), à l'API Brave Search (Brave Software Inc., États-Unis, qui conserve les journaux de requêtes jusqu'à 90 jours pour la facturation) et à Wikipedia. Ces fournisseurs voient uniquement le texte de la requête et l'IP du serveur — jamais votre IP, votre appareil ni votre identité — et les requêtes de tous les utilisateurs arrivent mélangées. Google, Bing, DuckDuckGo et Startpage ne sont pas interrogés directement. Vous pouvez aussi indiquer votre propre serveur SearXNG dans les Réglages ; votre requête va alors à ce serveur, que vous contrôlez, et sa confidentialité dépend de sa configuration.
 
-2. **Récupération de contenu web :** AISight récupère des pages web accessibles au public à partir des URL retournées par les résultats de recherche afin d'extraire le contenu textuel pour la synthèse par IA. Il s'agit de requêtes HTTP standard, similaires à la visite d'un site web dans un navigateur.
+2. **Récupération de contenu web :** AISight télécharge jusqu'à 5 pages web sources par réponse directement depuis votre appareil, et non via le serveur de recherche, pour en extraire le texte destiné à la synthèse par l'IA. Il charge aussi le favicon de chaque source depuis https://<domaine>/favicon.ico. Ces sites web voient votre adresse IP, comme lors d'une visite normale.
 
 AISight n'ajoute pas de paramètres de suivi, d'en-têtes personnalisés ou d'informations permettant de vous identifier à ces requêtes au-delà de ce qui est standard pour le chargement d'URL sur iOS/macOS.
 
@@ -59,13 +59,13 @@ Par défaut, tout le traitement IA dans AISight se fait entièrement sur votre a
 
 AISight lui-même ne s'intègre à aucun service tiers d'analyse, de publicité, de rapport de plantage ou de collecte de données.
 
-Votre instance SearXNG auto-hébergée peut avoir ses propres pratiques en matière de données selon sa configuration. Nous vous recommandons de consulter la documentation de SearXNG pour plus de détails.
+Via le serveur de recherche par défaut, le texte de votre requête parvient à Serper, Brave Search et Wikipedia. Chacun a ses propres conditions et sa propre politique de confidentialité, que je vous recommande de consulter. Si vous utilisez votre propre serveur SearXNG, celui-ci peut avoir ses propres pratiques en matière de données selon sa configuration.
 
-Les pages web récupérées pendant la recherche peuvent contenir leurs propres mécanismes de suivi, mais AISight n'extrait que le contenu en texte brut et n'exécute pas de JavaScript ni ne charge de ressources de suivi.
+Les pages web récupérées pendant la recherche peuvent contenir leurs propres mécanismes de suivi, mais AISight n'extrait que du texte brut et n'exécute pas de JavaScript. Les favicons sont chargés depuis le domaine de chaque source.
 
 ## Confidentialité des Enfants
 
-AISight ne collecte sciemment aucune information personnelle de quiconque, y compris les enfants de moins de 13 ans. Étant donné que nous ne collectons pas de données personnelles, il n'y a pas de données d'enfants à gérer. Cependant, le contenu généré par l'IA peut ne pas toujours être approprié pour tous les âges. La surveillance parentale est recommandée.
+AISight ne collecte sciemment aucune information personnelle de quiconque, y compris les enfants de moins de 13 ans. Comme je ne collecte pas de données personnelles, il n'y a pas de données d'enfants à gérer. Cependant, le contenu généré par l'IA peut ne pas toujours être approprié pour tous les âges. La surveillance parentale est recommandée.
 
 ## Vos Droits
 
@@ -74,7 +74,7 @@ AISight ne collecte sciemment aucune information personnelle de quiconque, y com
 - **Droit d'accès :** Toutes vos données sont stockées localement sur votre appareil et vous sont accessibles.
 - **Droit à l'effacement :** Vous pouvez supprimer toutes les données de l'application depuis les Réglages à tout moment, ou en supprimant l'application.
 - **Droit à la portabilité des données :** Vos données sont stockées dans des formats standard sur votre appareil.
-- **Droit de refuser la vente :** Nous ne vendons jamais vos données.
+- **Droit de refuser la vente :** Je ne vends jamais vos données.
 
 Ces droits s'appliquent aux utilisateurs de toutes les juridictions, y compris dans le cadre du Règlement Général sur la Protection des Données (RGPD) de l'UE et du California Consumer Privacy Act (CCPA).
 
@@ -82,20 +82,20 @@ Ces droits s'appliquent aux utilisateurs de toutes les juridictions, y compris d
 
 Vos données sont protégées par les fonctionnalités de sécurité intégrées à votre appareil Apple, notamment le chiffrement de l'appareil, l'isolation des applications (sandboxing) et les verrouillages biométriques ou par code. Étant donné qu'AISight stocke les données uniquement sur votre appareil à l'aide des frameworks d'Apple, vos données bénéficient de l'architecture de sécurité complète d'iOS et macOS.
 
-Les requêtes réseau vers votre instance SearXNG et les sites web sources utilisent le chiffrement HTTPS standard lorsque le serveur le prend en charge.
+Les requêtes réseau vers le serveur de recherche et les sites web sources utilisent le chiffrement HTTPS standard lorsque le serveur le prend en charge.
 
 ## Conservation des Données
 
-L'historique de recherche est conservé sur votre appareil jusqu'à ce que vous le supprimiez explicitement. Aucune donnée n'est conservée sur un serveur externe exploité par nous. Lorsque vous supprimez l'application, toutes les données stockées localement sont supprimées. La suppression de toutes les données dans les Réglages supprime également la clé d'API et les réglages de votre fournisseur personnalisé.
+L'historique de recherche est conservé sur votre appareil jusqu'à ce que vous le supprimiez explicitement. Je ne stocke vos recherches ni vos données personnelles sur aucun serveur. Lorsque vous supprimez l'application, toutes les données stockées localement sont supprimées. La suppression de toutes les données dans les Réglages supprime également la clé d'API et les réglages de votre fournisseur personnalisé.
 
 ## Ce Site Web
 
-Ce site web (private-search-intelligence.app) n'utilise ni cookies, ni analyse, ni suivi. Le formulaire de contact envoie votre message directement par e-mail et nous ne stockons pas vos données sur un serveur.
+Ce site web (private-search-intelligence.app) n'utilise ni cookies, ni analyse, ni suivi. Le formulaire de contact envoie votre message directement par e-mail et je ne stocke pas vos données sur un serveur.
 
 ## Modifications de Cette Politique
 
-Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Les modifications seront reflétées dans l'application avec une date de « Dernière mise à jour » actualisée. L'utilisation continue de l'application après les modifications constitue l'acceptation de la politique mise à jour.
+Je peux mettre à jour cette politique de confidentialité de temps en temps. Les modifications seront reflétées dans l'application avec une date de « Dernière mise à jour » actualisée. L'utilisation continue de l'application après les modifications constitue l'acceptation de la politique mise à jour.
 
 ## Contact
 
-Si vous avez des questions concernant cette politique de confidentialité, veuillez nous contacter à [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+Si vous avez des questions concernant cette politique de confidentialité, veuillez me contacter à [jesus@perezpaz.es](mailto:jesus@perezpaz.es).

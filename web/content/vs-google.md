@@ -13,26 +13,26 @@ layout: "single"
 | | AISight | Google AI Overviews |
 |---|---|---|
 | AI processing | On your device (opt-in: Apple Private Cloud Compute) | Google cloud |
-| Queries tracked | No | Yes (tied to Google account) |
+| Queries tracked | Not linked to you | Yes (tied to Google account) |
 | Account required | None | Google account |
 | Advertising | None | Ad-supported |
 | Data used for profiling | Never | Core business model |
 | Open source | Yes (MIT license) | No |
-| Search engine | SearXNG (multi-engine) | Google Search |
-| Data jurisdiction | EU (Finland) | US |
+| Search engine | SearXNG: Serper (Google results), Brave Search, Wikipedia | Google Search |
+| Data jurisdiction | Search server in EU (Finland) | US |
 | Price | Free / $4.99 once | Free (ad-supported) |
 
 ## The Fundamental Difference
 
 Google's business model is advertising. Every search you make builds your profile, which is used to serve targeted ads. Google AI Overviews are an extension of this model — they may reduce clicks to source websites while keeping you in Google's ecosystem longer.
 
-AISight has no ads, no tracking, no user profiles. The business model is transparent: a one-time $4.99 purchase for unlimited searches and Deep Search on our default server, or bring your own SearXNG instance and get everything for free. There is no incentive to track you.
+AISight has no ads, no tracking, no user profiles. The business model is transparent: a one-time $4.99 purchase for unlimited searches and Deep Search on the default server, or bring your own SearXNG instance and get everything for free. There is no incentive to track you.
 
 ## Search Quality
 
 Google has the world's largest search index. For pure search coverage, Google is hard to beat.
 
-AISight uses SearXNG, which aggregates results from Google, Bing, Brave, and more. You get multi-engine coverage without being tracked by any single provider.
+AISight uses SearXNG, which aggregates results from Serper (Google results), Brave Search and Wikipedia. The default search server strips your IP address and keeps no logs, so those providers see the question, never who asked it.
 
 ## AI Answers
 
@@ -45,7 +45,7 @@ Both provide AI-synthesized answers with source citations. Google's answers may 
 - You don't want your searches building an advertising profile
 - You want AI answers without being tracked across the web
 - You prefer independent, [open-source software](https://github.com/tx2z/aisight) over big tech platforms
-- You value EU data jurisdiction and GDPR protection
+- You value a search server in the EU (Finland) under GDPR
 - You're in the Apple ecosystem
 
 **Download AISight on the App Store: [iPhone & iPad](https://apps.apple.com/us/app/aisight-ai-search-answers/id6761124676?ct=website&mt=8) · [Mac](https://apps.apple.com/us/app/aisight-ai-search-answers/id6761124676?platform=mac&ct=website&mt=12)**

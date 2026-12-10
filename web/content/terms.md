@@ -6,7 +6,7 @@ layout: "single"
 
 # Terms of Use
 
-*Last updated: November 11, 2026*
+*Last updated: December 10, 2026*
 
 By using AISight, you agree to these terms. Please read them carefully.
 
@@ -16,7 +16,7 @@ By downloading, installing, or using AISight ("the App"), you agree to be bound 
 
 ## 2. Description of Service
 
-AISight is an answer engine that searches the web via a user-configured SearXNG server and generates answers using Apple Intelligence (FoundationModels framework), on-device by default or on Apple's Private Cloud Compute if you enable it. The App is free to download. An optional one-time in-app purchase (AISight Pro) unlocks additional features; there are no subscriptions. If you configure a custom AI provider, you use your own account and API key; the provider's terms apply, and any charges or limits it applies are your responsibility.
+AISight is an answer engine that searches the web via a SearXNG server (the default one or one you configure) and generates answers using Apple Intelligence (FoundationModels framework), on-device by default or on Apple's Private Cloud Compute if you enable it. The App is free to download. An optional one-time in-app purchase (AISight Pro) unlocks additional features; there are no subscriptions. If you configure a custom AI provider, you use your own account and API key; the provider's terms apply, and any charges or limits it applies are your responsibility.
 
 ## 3. AI-Generated Content Disclaimer
 
@@ -27,17 +27,17 @@ AISight uses artificial intelligence to generate answers based on web search res
 - You are solely responsible for verifying the accuracy of any information before relying on it.
 - Citations and sources are provided for reference; you should review original sources to confirm accuracy.
 
-The App provides information on an "as is" basis. We make no warranties regarding the accuracy, completeness, reliability, or suitability of AI-generated content for any purpose.
+The App provides information on an "as is" basis. I make no warranties regarding the accuracy, completeness, reliability, or suitability of AI-generated content for any purpose.
 
 ## 4. SearXNG Server Configuration
 
-AISight requires a SearXNG server to function. You are responsible for:
+AISight sends your search queries to a SearXNG server. By default this is the server operated by the developer, provided as is with no guarantee of availability. You may set your own server in Settings. If you use your own server, you are responsible for:
 
 - Providing and maintaining your own SearXNG server or using one you have authorization to access.
 - Ensuring your SearXNG server complies with applicable laws and the terms of service of the search engines it queries.
 - The security and privacy configuration of your SearXNG instance.
 
-We do not provide, operate, or guarantee any SearXNG server.
+I do not guarantee any SearXNG server, including the default one.
 
 ## 5. Acceptable Use
 
@@ -71,11 +71,11 @@ The App is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties o
 
 ## 9. Changes to Terms
 
-We reserve the right to modify these terms at any time. Changes will be reflected within the App with an updated date. Your continued use of the App after changes constitutes acceptance of the revised terms.
+I reserve the right to modify these terms at any time. Changes will be reflected within the App with an updated date. Your continued use of the App after changes constitutes acceptance of the revised terms.
 
 ## 10. Termination
 
-You may stop using the App at any time by deleting it from your device. We reserve the right to modify or discontinue the App at any time without notice.
+You may stop using the App at any time by deleting it from your device. I reserve the right to modify or discontinue the App at any time without notice.
 
 ## 11. Indemnification
 
@@ -101,4 +101,4 @@ These terms shall be governed by and construed in accordance with the laws of Sp
 
 ## 15. Contact
 
-For questions about these Terms of Use, please contact us at [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+For questions about these Terms of Use, please contact me at [jesus@perezpaz.es](mailto:jesus@perezpaz.es).

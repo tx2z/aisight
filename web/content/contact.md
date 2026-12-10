@@ -1,5 +1,5 @@
 ---
-title: "Contact Us"
-description: "Get in touch with the AISight team. Questions, feedback, or privacy concerns — we're here to help."
+title: "Contact"
+description: "Get in touch with me. Questions, feedback, or privacy concerns — I'm here to help."
 layout: "contact"
 ---

@@ -1,5 +1,5 @@
 ---
 title: "Kontakt"
-description: "Kontaktieren Sie das AISight-Team. Fragen, Feedback oder Datenschutzanliegen — wir helfen Ihnen gerne weiter."
+description: "Kontaktieren Sie mich. Fragen, Feedback oder Datenschutzanliegen — ich helfe Ihnen gerne weiter."
 layout: "contact"
 ---

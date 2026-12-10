@@ -6,7 +6,7 @@ layout: "single"
 
 # Nutzungsbedingungen
 
-*Letzte Aktualisierung: 11. November 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*
 
 Durch die Nutzung von AISight stimmen Sie diesen Bedingungen zu. Bitte lesen Sie sie sorgfältig durch.
 
@@ -16,7 +16,7 @@ Durch das Herunterladen, Installieren oder Nutzen von AISight („die App") erkl
 
 ## 2. Beschreibung des Dienstes
 
-AISight ist eine Antwortmaschine, die über einen benutzerkonfigurierten SearXNG-Server im Web sucht und Antworten mithilfe von Apple Intelligence (FoundationModels-Framework) generiert, standardmäßig auf dem Gerät oder, wenn Sie es aktivieren, über Apples Private Cloud Compute. Die App ist kostenlos herunterladbar. Ein optionaler einmaliger In-App-Kauf (AISight Pro) schaltet zusätzliche Funktionen frei; es gibt keine Abonnements. Wenn Sie einen benutzerdefinierten KI-Anbieter konfigurieren, nutzen Sie Ihr eigenes Konto und Ihren eigenen API-Schlüssel; es gelten die Bedingungen des Anbieters, und alle von ihm berechneten Kosten und festgelegten Limits liegen in Ihrer Verantwortung.
+AISight ist eine Antwortmaschine, die über einen SearXNG-Server (den Standardserver oder einen von Ihnen konfigurierten) im Web sucht und Antworten mithilfe von Apple Intelligence (FoundationModels-Framework) generiert, standardmäßig auf dem Gerät oder, wenn Sie es aktivieren, über Apples Private Cloud Compute. Die App ist kostenlos herunterladbar. Ein optionaler einmaliger In-App-Kauf (AISight Pro) schaltet zusätzliche Funktionen frei; es gibt keine Abonnements. Wenn Sie einen benutzerdefinierten KI-Anbieter konfigurieren, nutzen Sie Ihr eigenes Konto und Ihren eigenen API-Schlüssel; es gelten die Bedingungen des Anbieters, und alle von ihm berechneten Kosten und festgelegten Limits liegen in Ihrer Verantwortung.
 
 ## 3. Haftungsausschluss für KI-generierte Inhalte
 
@@ -27,17 +27,17 @@ AISight verwendet künstliche Intelligenz, um Antworten auf Basis von Web-Sucher
 - Sie allein für die Überprüfung der Richtigkeit von Informationen verantwortlich sind, bevor Sie sich darauf verlassen.
 - Zitate und Quellen als Referenz bereitgestellt werden; Sie sollten die Originalquellen überprüfen, um die Richtigkeit zu bestätigen.
 
-Die App stellt Informationen auf einer „Wie besehen"-Basis bereit. Wir geben keine Garantien hinsichtlich der Genauigkeit, Vollständigkeit, Zuverlässigkeit oder Eignung von KI-generierten Inhalten für irgendeinen Zweck.
+Die App stellt Informationen auf einer „Wie besehen"-Basis bereit. Ich gebe keine Garantien hinsichtlich der Genauigkeit, Vollständigkeit, Zuverlässigkeit oder Eignung von KI-generierten Inhalten für irgendeinen Zweck.
 
 ## 4. SearXNG-Serverkonfiguration
 
-AISight benötigt einen SearXNG-Server, um zu funktionieren. Sie sind verantwortlich für:
+AISight sendet Ihre Suchanfragen an einen SearXNG-Server. Standardmäßig ist das der vom Entwickler betriebene Server, der ohne Verfügbarkeitsgarantie „wie besehen“ bereitgestellt wird. In den Einstellungen können Sie einen eigenen Server verwenden. Wenn Sie einen eigenen Server nutzen, sind Sie verantwortlich für:
 
 - Die Bereitstellung und Wartung Ihres eigenen SearXNG-Servers oder die Nutzung eines Servers, für den Sie eine Zugriffsberechtigung haben.
 - Die Sicherstellung, dass Ihr SearXNG-Server die geltenden Gesetze und die Nutzungsbedingungen der abgefragten Suchmaschinen einhält.
 - Die Sicherheits- und Datenschutzkonfiguration Ihrer SearXNG-Instanz.
 
-Wir stellen keinen SearXNG-Server bereit, betreiben oder garantieren keinen.
+Ich garantiere keinen SearXNG-Server, auch nicht den Standardserver.
 
 ## 5. Akzeptable Nutzung
 
@@ -71,11 +71,11 @@ Die App wird auf einer „WIE BESEHEN"- und „WIE VERFÜGBAR"-Basis bereitgeste
 
 ## 9. Änderungen der Bedingungen
 
-Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern. Änderungen werden innerhalb der App mit einem aktualisierten Datum angezeigt. Ihre fortgesetzte Nutzung der App nach Änderungen stellt die Annahme der geänderten Bedingungen dar.
+Ich behalte mir das Recht vor, diese Bedingungen jederzeit zu ändern. Änderungen werden innerhalb der App mit einem aktualisierten Datum angezeigt. Ihre fortgesetzte Nutzung der App nach Änderungen stellt die Annahme der geänderten Bedingungen dar.
 
 ## 10. Kündigung
 
-Sie können die Nutzung der App jederzeit beenden, indem Sie sie von Ihrem Gerät löschen. Wir behalten uns das Recht vor, die App jederzeit ohne Vorankündigung zu ändern oder einzustellen.
+Sie können die Nutzung der App jederzeit beenden, indem Sie sie von Ihrem Gerät löschen. Ich behalte mir das Recht vor, die App jederzeit ohne Vorankündigung zu ändern oder einzustellen.
 
 ## 11. Freistellung
 
@@ -101,4 +101,4 @@ Diese Bedingungen unterliegen den Gesetzen Spaniens und werden nach diesen ausge
 
 ## 15. Kontakt
 
-Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie uns bitte unter [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
+Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie mich bitte unter [jesus@perezpaz.es](mailto:jesus@perezpaz.es).
