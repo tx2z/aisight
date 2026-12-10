@@ -26,7 +26,7 @@ struct OnboardingView: View {
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
 
-                Text("Search is powered by a private SearXNG server. No queries are stored or tracked.")
+                Text("By default, search runs through a private SearXNG server that hides your IP address from search providers and keeps no logs.")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
@@ -75,7 +75,7 @@ struct OnboardingView: View {
                 }
                 .padding(.horizontal, 24)
 
-                Text("By continuing, you agree to our [Terms of Use](aisight://terms) and [Privacy Policy](aisight://privacy).")
+                Text("By continuing, you agree to the [Terms of Use](aisight://terms) and [Privacy Policy](aisight://privacy).")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)

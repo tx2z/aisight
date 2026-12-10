@@ -7,7 +7,7 @@ struct TermsOfUseView: View {
                 Text("Terms of Use")
                     .font(.largeTitle.bold())
 
-                Text("Last updated: November 11, 2026")
+                Text("Last updated: December 10, 2026")
                     .font(.caption)
                     .foregroundStyle(.secondary)
 
@@ -48,21 +48,22 @@ struct TermsOfUseView: View {
                         relying on it.\n\
                         \u{2022} Citations and sources are provided for reference; you should review original sources \
                         to confirm accuracy.\n\n\
-                        The App provides information on an "as is" basis. We make no warranties regarding the \
+                        The App provides information on an "as is" basis. I make no warranties regarding the \
                         accuracy, completeness, reliability, or suitability of AI-generated content for any purpose.
                         """
                     )
 
                     LegalSectionView(
-                        title: "4. SearXNG Server Configuration",
+                        title: "4. Search Server",
                         content: """
-                        AISight requires a SearXNG server to function. You are responsible for:\n\n\
-                        \u{2022} Providing and maintaining your own SearXNG server or using one you have \
-                        authorization to access.\n\
-                        \u{2022} Ensuring your SearXNG server complies with applicable laws and the terms \
-                        of service of the search engines it queries.\n\
-                        \u{2022} The security and privacy configuration of your SearXNG instance.\n\n\
-                        We do not provide, operate, or guarantee any SearXNG server.
+                        By default, AISight uses a search server operated by me. It is provided as is, without \
+                        guarantees of availability, and I may limit or change it. You may instead set your own \
+                        SearXNG server in Settings. If you do, you are responsible for:\n\n\
+                        \u{2022} Providing and maintaining it, or using one you have authorization to access.\n\
+                        \u{2022} Ensuring it complies with applicable laws and the terms of service of the \
+                        search engines it queries.\n\
+                        \u{2022} Its security and privacy configuration.\n\n\
+                        I do not guarantee any SearXNG server, including the default one.
                         """
                     )
 
@@ -119,7 +120,7 @@ struct TermsOfUseView: View {
                     LegalSectionView(
                         title: "9. Changes to Terms",
                         content: """
-                        We reserve the right to modify these terms at any time. Changes will be reflected within \
+                        I reserve the right to modify these terms at any time. Changes will be reflected within \
                         the App with an updated date. Your continued use of the App after changes constitutes \
                         acceptance of the revised terms.
                         """
@@ -129,7 +130,7 @@ struct TermsOfUseView: View {
                         title: "10. Termination",
                         content: """
                         You may stop using the App at any time by deleting it from your device. \
-                        We reserve the right to modify or discontinue the App at any time without notice.
+                        I reserve the right to modify or discontinue the App at any time without notice.
                         """
                     )
                 }
@@ -193,7 +194,7 @@ struct TermsOfUseView: View {
                     LegalSectionView(
                         title: "15. Contact",
                         content: """
-                        For questions about these Terms of Use, please contact us at:\n\n\
+                        For questions about these Terms of Use, please contact me at:\n\n\
                         Email: jesus@perezpaz.es
                         """
                     )
