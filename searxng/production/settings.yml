@@ -1,5 +1,8 @@
 use_default_settings: true
 
+general:
+  contact_url: "https://private-search-intelligence.app/"
+
 server:
   secret_key: "REPLACE_WITH_openssl_rand_hex_32"
   bind_address: "0.0.0.0"
@@ -23,20 +26,41 @@ outgoing:
   enable_http2: true
 
 engines:
+  # Removed from this instance: google (access denied), duckduckgo (CAPTCHA),
+  # bing (unrelated results), brave (results with /go/v1/ redirect URLs).
   - name: google
     engine: google
-    shortcut: g
-    weight: 1.5
+    inactive: true
+
+  - name: duckduckgo
+    engine: duckduckgo
+    inactive: true
 
   - name: bing
     engine: bing
-    shortcut: b
-    weight: 1.0
+    inactive: true
 
   - name: brave
     engine: brave
-    shortcut: br
-    weight: 1.2
+    inactive: true
+
+  # brave.images, brave.videos and brave.news use the brave network, so they go too
+  - name: brave.images
+    engine: brave
+    inactive: true
+
+  - name: brave.videos
+    engine: brave
+    inactive: true
+
+  - name: brave.news
+    engine: brave
+    inactive: true
+
+  - name: google cse
+    engine: google_cse
+    shortcut: goc
+    weight: 1.5
 
   - name: wikipedia
     engine: wikipedia
