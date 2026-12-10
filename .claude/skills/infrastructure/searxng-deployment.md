@@ -58,7 +58,7 @@ All service code uses `effectiveSearXNGBaseURL`, never the default directly.
 
 `AppState.checkServerAvailability()` delegates to `SearXNGService.checkAvailability()`:
 
-1. Sends a test query: `GET {baseURL}/search?q=test&format=json&engines=...&language=en`
+1. Sends a test query: `GET {baseURL}/search?q=test&format=json&language=en`
 2. Returns `true` if HTTP 2xx response
 3. Returns `false` on any error
 
@@ -85,7 +85,7 @@ All service code uses `effectiveSearXNGBaseURL`, never the default directly.
 ### Endpoint
 
 ```
-GET {baseURL}/search?q={query}&format=json&engines=google,bing,brave&language={lang}&categories=general
+GET {baseURL}/search?q={query}&format=json&language={lang}&categories=general
 ```
 
 ### Timeout

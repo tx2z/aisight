@@ -4,13 +4,7 @@
 
 ## Adding a New Search Engine
 
-Edit `AppConfig.searchEngines` to add the engine name:
-
-```swift
-static let searchEngines = "google,bing,brave,duckduckgo"
-```
-
-SearXNG handles the rest — no other code changes needed. The engine must be enabled in your SearXNG instance configuration.
+Enable the engine in the SearXNG server's `settings.yml` (production mirror: `searxng/production/settings.yml`). The app does not send an `engines` parameter, so no code changes are needed.
 
 ## Modifying the System Prompt
 

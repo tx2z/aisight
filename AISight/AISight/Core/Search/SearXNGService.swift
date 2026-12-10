@@ -10,7 +10,6 @@ final class SearXNGService: SearchService, Sendable {
         components.queryItems = [
             URLQueryItem(name: "q", value: query),
             URLQueryItem(name: "format", value: "json"),
-            URLQueryItem(name: "engines", value: AppConfig.searchEngines),
             URLQueryItem(name: "language", value: language),
             URLQueryItem(name: "categories", value: AppConfig.searchCategories),
         ]
@@ -125,7 +124,6 @@ final class SearXNGService: SearchService, Sendable {
         components.queryItems = [
             URLQueryItem(name: "q", value: "test"),
             URLQueryItem(name: "format", value: "json"),
-            URLQueryItem(name: "engines", value: AppConfig.searchEngines),
             URLQueryItem(name: "language", value: "en"),
         ]
         guard let url = components.url else {

@@ -24,7 +24,7 @@ AISight searches the web via a self-hosted SearXNG instance. `SearXNGService` se
 ### search(query:language:) -> SearchOutput
 
 1. Build URL: `{effectiveSearXNGBaseURL}/search` with URLComponents
-2. Query params: `q`, `format=json`, `engines`, `language`, `categories`
+2. Query params: `q`, `format=json`, `language`, `categories`
 3. Send via `URLSession.shared` with `searchTimeoutSeconds` (10s) timeout
 4. Error mapping:
    - `URLError.timedOut` → `SearchError.timeout`
@@ -92,7 +92,7 @@ Sends test query (`q=test`) to search endpoint. Returns true if HTTP 2xx.
 
 ## Common Modifications
 
-**Adding search engines:** Edit `AppConfig.searchEngines` string.
+**Adding search engines:** Engines are configured in the SearXNG server's `settings.yml` (production mirror: `searxng/production/settings.yml`); the app does not send an `engines` parameter.
 
 **Changing ranking:** Modify `processResults()` or `rrfK` constant. Higher k reduces top-rank advantage.
 

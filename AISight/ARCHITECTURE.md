@@ -29,7 +29,6 @@
 struct AppConfig {
     // MARK: - SearXNG Configuration
     static let defaultSearXNGBaseURL = "https://searxng.example.com"
-    static let searchEngines = "google,bing,duckduckgo"
     static let maxResults = 5
     static let searchTimeout: TimeInterval = 10.0
     static let searchLanguage = "en"
@@ -201,7 +200,6 @@ GET {userSettings.searxngBaseURL}/search
 |---|---|---|
 | `q` | User's query (URL-encoded) | User input |
 | `format` | `json` | Hardcoded |
-| `engines` | `google,bing,duckduckgo` | `AppConfig.searchEngines` |
 | `language` | `en` | `UserSettings.language` or `AppConfig.searchLanguage` |
 | `pageno` | `1` | Hardcoded for v1.0 |
 | `categories` | `general` | `AppConfig.searchCategories` |

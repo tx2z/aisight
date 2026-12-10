@@ -17,7 +17,6 @@
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
-| `searchEngines` | `String` | `"google,bing,brave"` | Comma-separated SearXNG engine names |
 | `searchCategories` | `String` | `"general"` | SearXNG search category |
 | `maxResults` | `Int` | `5` | Max search results used as sources. Directly impacts context window budget (~400 tokens each). |
 | `supportedLanguages` | `[(code, englishName, nativeName)]` | 9 languages | The only language list (prompts and Settings pickers). `supportedLanguageCode(from:)` extracts a supported base code from an identifier. |

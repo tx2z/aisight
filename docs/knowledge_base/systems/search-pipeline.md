@@ -15,7 +15,7 @@ AISight's search pipeline transforms a user's natural language question into a c
 `SearXNGService.search(query:language:)` sends an HTTP GET to the configured SearXNG instance:
 
 ```
-GET {baseURL}/search?q={query}&format=json&engines=google,bing,brave&language={lang}&categories=general
+GET {baseURL}/search?q={query}&format=json&language={lang}&categories=general
 ```
 
 - Timeout: 10 seconds

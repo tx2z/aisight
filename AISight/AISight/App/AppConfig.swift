@@ -14,7 +14,6 @@ nonisolated enum AppConfig: Sendable {
     }
 
     // SearXNG search parameters
-    static let searchEngines = "google,bing,brave"
     static let searchCategories = "general"
     static let maxResults = 5
     /// The one list of supported languages: code, English name (for prompts), native name (for pickers).
