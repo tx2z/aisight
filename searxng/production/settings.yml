@@ -25,6 +25,13 @@ outgoing:
   useragent_suffix: ""
   enable_http2: true
 
+# Drops results hosted on Google (redirect links such as www.google.com/goto?url=...
+# and translate.google.com wrappers); subdomains like support.google.com stay.
+hostnames:
+  remove:
+    - '^(www\.)?google\.[a-z.]+$'
+    - '^translate\.google\.[a-z.]+$'
+
 engines:
   # Removed from this instance: google cse (replaced by paid APIs), google (access denied), duckduckgo (CAPTCHA),
   # bing (unrelated results), brave (results with /go/v1/ redirect URLs).
